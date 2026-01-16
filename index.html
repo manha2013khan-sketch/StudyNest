@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyNest - Your Global Study Buddy</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #e8f4f8, #f0f8ff);
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: #a8d5e2;
+            padding: 20px;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #fff;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.4);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        .hero {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .hero h2 {
+            font-size: 1.8em;
+            color: #5a7d9a;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 10px;
+            background: #ffb74d;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #ff9800;
+        }
+        .section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .carousel {
+            display: flex;
+            overflow-x: auto;
+            gap: 20px;
+            padding: 10px;
+        }
+        .item {
+            min-width: 250px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        footer {
+            background: #a8d5e2;
+            text-align: center;
+            padding: 20px;
+            border-radius: 20px 20px 0 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>StudyNest</h1>
+        <nav>
+    <a href="index.html">Home</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="notes.html">Notes</a>
+    <a href="projects.html">Projects</a>
+    <a href="quizzes.html">Quizzes</a>
+    <a href="creativity.html">Creativity</a>
+    <a href="world.html">World Corner</a>
+    <a href="about.html">About</a>
+</nav>
+    </header>
+
+    <div class="container">
+        <div class="hero">
+            <h2>Welcome to StudyNest – Your Global Study Buddy! Dive into fun, stress-free learning tailored just for you.</h2>
+            <a href="#subjects" class="btn">Explore Subjects</a>
+            <a href="#quizzes" class="btn">Try a Quiz</a>
+            <a href="#creativity" class="btn">Get Creative</a>
+        </div>
+
+        <div class="section">
+            <h3>Featured Notes</h3>
+            <div class="carousel">
+                <div class="item">
+                    <img src="https://via.placeholder.com/250x150?text=Math+Fractions" alt="Math Fractions">
+                    <h4>Quick Math Revision: Fractions</h4>
+                    <p>Simple explanations and diagrams.</p>
+                </div>
+                <div class="item">
+                    <img src="https://via.placeholder.com/250x150?text=Ancient+History" alt="Ancient History">
+                    <h4>Global History: Ancient Civilizations</h4>
+                    <p>Key points and mind maps.</p>
+                </div>
+                <div class="item">
+                    <img src="https://via.placeholder.com/250x150?text=Science+Basics" alt="Science Basics">
+                    <h4>Science Basics: Ecosystems</h4>
+                    <p>Summaries and quick facts.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>Weekly Quiz</h3>
+            <p><strong>Science Trivia Challenge:</strong> Test your knowledge! Question: What is the chemical symbol for water?</p>
+            <a href="#quizzes" class="btn">Take Quiz</a>
+        </div>
+
+        <div class="section">
+            <h3>Creativity Prompt of the Day</h3>
+            <p><strong>Draw your dream vacation spot!</strong> Grab some colors and let your imagination flow. It's a gentle way to unwind.</p>
+            <a href="#creativity" class="btn">Explore More</a>
+        </div>
+
+        <div class="section">
+            <h3>Popular Global Articles</h3>
+            <div class="carousel">
+                <div class="item">
+                    <img src="https://via.placeholder.com/250x150?text=African+Cultures" alt="African Cultures">
+                    <h4>Exploring African Cultures</h4>
+                    <p>Diverse traditions and histories.</p>
+                </div>
+                <div class="item">
+                    <img src="https://via.placeholder.com/250x150?text=Ocean+Facts" alt="Ocean Facts">
+                    <h4>Fun Facts About Oceans</h4>
+                    <p>Geography and global wonders.</p>
+                </div>
+                <div class="item">
+                    <img src="https://via.placeholder.com/250x150?text=Asian+History" alt="Asian History">
+                    <h4>Asian History Highlights</h4>
+                    <p>Key events and cultures.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 StudyNest. A safe place to learn globally. Contact us for more!</p>
+    </footer>
+
+    <script>
+        // Simple carousel scroll (optional enhancement)
+        const carousels = document.querySelectorAll('.carousel');
+        carousels.forEach(carousel => {
+            carousel.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                carousel.scrollLeft += e.deltaY;
+            });
+        });
+    </script>
+</body>
+</html>

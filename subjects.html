@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subjects - StudyNest</title>
+    <style>
+        body { font-family: 'Poppins', sans-serif; margin: 0; padding: 0; background: linear-gradient(to bottom, #e8f4f8, #f0f8ff); color: #333; line-height: 1.6; }
+        header { background: #a8d5e2; padding: 20px; text-align: center; border-radius: 0 0 20px 20px; }
+        h1 { margin: 0; font-size: 2.5em; color: #fff; }
+        nav { margin-top: 10px; }
+        nav a { margin: 0 15px; text-decoration: none; color: #fff; font-weight: bold; padding: 10px 15px; border-radius: 20px; background: rgba(255, 255, 255, 0.2); transition: background 0.3s; }
+        nav a:hover { background: rgba(255, 255, 255, 0.4); }
+        .container { max-width: 1200px; margin: 20px auto; padding: 20px; }
+        .section { margin-bottom: 40px; padding: 20px; background: #fff; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .subject-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .subject { padding: 15px; background: #f9f9f9; border-radius: 10px; text-align: center; }
+        .subject img { width: 100%; height: 150px; object-fit: cover; border-radius: 10px; }
+        .btn { display: inline-block; padding: 10px 20px; background: #ffb74d; color: #fff; text-decoration: none; border-radius: 25px; font-weight: bold; transition: background 0.3s; }
+        .btn:hover { background: #ff9800; }
+        footer { background: #a8d5e2; text-align: center; padding: 20px; border-radius: 20px 20px 0 0; margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>StudyNest</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="notes.html">Notes</a>
+            <a href="projects.html">Projects</a>
+            <a href="quizzes.html">Quizzes</a>
+            <a href="creativity.html">Creativity</a>
+            <a href="world.html">World Corner</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Explore Subjects</h2>
+        <p>Choose a subject to start learning with simple, fun lessons!</p>
+        <div class="subject-grid">
+            <div class="subject">
+                <img src="https://via.placeholder.com/250x150?text=Science" alt="Science">
+                <h3>Science</h3>
+                <p>Explore biology, physics, and chemistry.</p>
+                <a href="#science-lessons" class="btn">View Lessons</a>
+            </div>
+            <div class="subject">
+                <img src="https://via.placeholder.com/250x150?text=Math" alt="Math">
+                <h3>Math</h3>
+                <p>Master algebra, geometry, and more.</p>
+                <a href="#math-lessons" class="btn">View Lessons</a>
+            </div>
+            <div class="subject">
+                <img src="https://via.placeholder.com/250x150?text=English" alt="English">
+                <h3>English Literature & Grammar</h3>
+                <p>Read stories and improve writing.</p>
+                <a href="#english-lessons" class="btn">View Lessons</a>
+            </div>
+            <div class="subject">
+                <img src="https://via.placeholder.com/250x150?text=Social+Studies" alt="Social Studies">
+                <h3>Global Social Studies</h3>
+                <p>Learn about history and societies.</p>
+                <a href="#social-lessons" class="btn">View Lessons</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 StudyNest. A safe place to learn globally.</p>
+    </footer>
+</body>
+</html>
